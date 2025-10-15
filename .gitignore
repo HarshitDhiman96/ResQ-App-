@@ -1,0 +1,41 @@
+Set-Content -Path .gitignore -Value @"
+# Node / dependencies
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js
+/.next/
+/out/
+.next/
+/build
+/.vercel
+
+# Production / build
+dist/
+build/
+out/
+
+# Env / secrets
+.env
+.env.*.local
+.env.local
+
+# Logs
+*.log
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Misc
+*.tgz
+"@
